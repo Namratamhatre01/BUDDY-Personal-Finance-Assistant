@@ -1,25 +1,33 @@
-# BUDDY-Personal-Finance-Assistant
-# BUDDY – Personal Finance Assistant
+# 💰 BUDDY – Personal Finance Assistant
 
-BUDDY is a beginner-friendly personal finance web application built with Python and Flask. It helps users record income and expenses, view their available balance, and check whether a planned purchase fits their current balance.
+**Your friendly companion for smarter money management!**
 
-## Features
-- Add income and expense transactions.
-- Categorise transactions.
-- View total income, total expenses and available balance.
-- Check the affordability of a planned purchase.
-- Responsive dashboard layout.
+BUDDY is a personal finance web application developed using Python Flask, HTML, CSS and JavaScript. It helps users track their income, manage expenses and understand their available balance.
 
-## Technologies
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
+## ✨ Features
 
-## Project structure
+- 💵 Add and track income.
+- 🛒 Record daily expenses.
+- 📊 View total income and expenses.
+- 💰 Calculate available balance.
+- 🎯 Check whether a planned purchase is affordable.
+- 📁 Categorise financial transactions.
+- 📱 Responsive dashboard interface.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application logic |
+| Flask | Backend framework |
+| HTML | Website structure |
+| CSS | Website styling |
+| JavaScript | Frontend interactions |
+
+## 📂 Project Structure
+
 ```text
-BUDDY-Personal-Finance-Assistant/
+BUDDY/
 ├── app.py
 ├── requirements.txt
 ├── README.md
@@ -31,23 +39,42 @@ BUDDY-Personal-Finance-Assistant/
     └── script.js
 ```
 
-## Run locally
+## 🚀 How to Run the Project
+
 1. Install Python 3.
-2. Open a terminal in this project folder.
-3. Create and activate a virtual environment (recommended).
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
 4. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Start the app:
-   ```bash
-   python app.py
-   ```
-6. Open `http://127.0.0.1:5000` in your browser.
 
-## Important note
-This is an educational starter project. Transactions are stored temporarily in application memory and will reset when the server restarts. It does not use a database, user accounts, encryption, or production-grade security. Do not enter real or sensitive financial information.
+```bash
+pip install -r requirements.txt
+```
 
-## Author
-Namrata Ganesh Mhatre
+5. Run the application:
+
+```bash
+python app.py
+```
+
+6. Open your browser and visit:
+
+`http://127.0.0.1:5000`
+
+## 👩‍💻 Developed By
+
+**Namrata Ganesh Mhatre**
+
+BSc Information Technology Student
+
+## 📌 Project Purpose
+
+This project was developed as a learning initiative to explore Python Flask, web development and personal finance management.
+
+## ⚠️ Project Limitations
+
+This educational version stores transactions temporarily in memory. Data resets when the application restarts. It is not intended for real financial information.
+
+---
+
+⭐ Thank you for visiting my project!
 
